@@ -1,0 +1,12 @@
+:root {
+  --color-bg: #FEFAE0;
+  --color-accent: #BC6C25;
+  --color-text: #283618;
+  --color-text-light: #606C38;
+  --font-family: 'Instrument Sans', sans-serif;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}

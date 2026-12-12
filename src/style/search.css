@@ -1,0 +1,30 @@
+:root {
+  --color-bg: #FEFAE0;
+  --color-accent: #BC6C25;
+  --color-text: #283618;
+  --color-text-light: #606C38;
+  --font-family: 'Instrument Sans', sans-serif;
+}
+
+input {
+    width: 40vw;
+    height: 6vh;
+    border-radius:15px;
+    border: 2px solid var(--color-text);
+    padding: 5px;
+    margin: 20px;
+    background-color: var(--color-bg);
+    color: var(--color-text)
+}
+
+.search-input {
+    align-self: center;
+    justify-self: center;
+}
+
+button {
+    background-color: var(--color-accent);
+    height: 6vh;
+    width: 6vh;
+    color: var(--color-bg);
+}
