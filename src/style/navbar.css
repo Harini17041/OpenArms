@@ -18,6 +18,7 @@
     align-items: left;
     justify-content: left;
     box-shadow: 0 2px 8px rgba(40, 54, 24, 0.12);
+    z-index: 1000;
 }
 
 .nav-link {
