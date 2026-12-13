@@ -4,7 +4,6 @@ import { useSearchParams, useNavigate } from "react-router-dom";
 import { supabase } from "../services/supabase";
 import "../style/Explore.css"
 
-// Normalise text for comparisons
 function normalise(value) {
     return String(value || "")
         .toLowerCase()
@@ -26,6 +25,7 @@ function Explore() {
     const categories = [
         "All",
         "Shelter",
+        "Safety",
         "Mental Health",
         "Healthcare",
         "Education",
@@ -295,15 +295,8 @@ function Explore() {
                             >
 
                                 <div className="resourceCardTop">
-
-                                    <span className="resourceCategory">
-                                        {resource.category}
-                                    </span>
-
-                                    <span className="resourceArrow">
-                                        ↗
-                                    </span>
-
+                                    <span className="resourceCategory">{resource.category}</span>
+                                    <span className="resourceArrow">↗</span>
                                 </div>
 
 
@@ -343,6 +336,7 @@ function Explore() {
                                 >
                                     View resource →
                                 </button>
+
 
                             </article>
 

@@ -1,0 +1,111 @@
+
+.accountPage {
+    min-height: 80vh;
+    padding: 60px 8%;
+    background-color: #FEFAE0;
+    color: #283618;
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.accountHeader {
+    margin-bottom: 40px;
+}
+
+.accountEyebrow {
+    color: #BC6C25;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.accountHeader h1 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.accountHeader > p:last-child {
+    color: #606C38;
+}
+
+.accountContent {
+    max-width: 750px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.accountCard {
+    background-color: white;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #e8e5d3;
+}
+
+.accountCard h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.accountCard > p {
+    color: #606C38;
+    line-height: 1.6;
+}
+
+.accountDetail {
+    padding: 15px 0;
+    border-bottom: 1px solid #e8e5d3;
+}
+
+.accountDetail:last-child {
+    border-bottom: none;
+}
+
+.accountDetail span {
+    color: #606C38;
+    font-size: 13px;
+}
+
+.accountDetail p {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.accountLink {
+    display: inline-block;
+    margin-top: 15px;
+    color: #BC6C25;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.accountLink:hover {
+    text-decoration: underline;
+}
+
+.accountActions {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.logoutButton {
+    background-color: #283618;
+    color: #FEFAE0;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    width: 8vw;
+    justify-content: center;
+}
+
+.logoutButton:hover {
+    background-color: #606C38;
+}
+
+.accountError {
+    color: #b33a32;
+}

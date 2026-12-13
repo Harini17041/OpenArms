@@ -1,0 +1,98 @@
+
+.resourceDetails {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+    color: var(--color-text);
+}
+
+.backButton {
+    background: none;
+    border: none;
+    color: var(--color-text-light);
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.resourceHero {
+    background: var(--color-bg);
+    padding: 45px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.resourceHero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.resourceCategory {
+    background: var(--color-accent);
+    color: white;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.resourceLocation {
+    color: var(--color-text-light);
+    margin-bottom: 20px;
+}
+
+.resourceDescription {
+    max-width: 750px;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.resourceInformation {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.resourceInfoCard {
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+}
+
+.resourceInfoCard h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.resourceInfoCard p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.resourceInfoCard a {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.resourceNotFound {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.resourceNotFound button {
+    width: 8vw;
+}
+
+@media (max-width: 650px) {
+    .resourceInformation {
+        grid-template-columns: 1fr;
+    }
+
+    .resourceHero {
+        padding: 25px;
+    }
+
+    .resourceHero h1 {
+        font-size: 30px;
+    }
+}

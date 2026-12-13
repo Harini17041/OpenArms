@@ -19,8 +19,12 @@
     gap: 18px;
 }
 
+h2 {
+    color: var(--color-bg);
+}
+
 .cateCard {
-    background-color: var(--color-bg);
+    background-color: white;
     color: var(--color-text);
 
     width: 50vw;

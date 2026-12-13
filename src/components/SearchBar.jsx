@@ -1,12 +1,14 @@
 import "../style/search.css";
-import { useEffect, useState } from 'react';
 import { supabase } from '../services/supabase';
+import { useEffect, useState } from 'react';
+import { useNavigate } from "react-router-dom";
 
 function Search({ onSelect }) {
     const [query, setQuery] = useState('');
     const [results, setResults] = useState([]);
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState('');
+    const navigate = useNavigate();
 
     useEffect(() => {
         if (!query.trim()) {
@@ -39,6 +41,10 @@ function Search({ onSelect }) {
         return () => clearTimeout(delaySearch);
 
     }, [query]);
+
+    function openResource(id) {
+        navigate(`/resource/${id}`);
+    }
 
     return (
         <div className="search-container">
@@ -92,15 +98,57 @@ function Search({ onSelect }) {
                             role={onSelect ? 'button' : undefined}
                             tabIndex={onSelect ? 0 : undefined}
                         >
+                            
+                            <div className="resourceCardTop">
+
+                                    <span className="resourceCategory">
+                                        {resource.category}
+                                    </span>
+
+                                    <span className="resourceArrow">
+                                        ↗
+                                    </span>
+
+                            </div>
+
                             <h3>{resource.name}</h3>
 
-                            <p>{resource.category}</p>
 
-                            <p>{resource.location}</p>
+                                <p className="resourceDescription">
+                                    {resource.description ||
+                                        "More information about this resource is available."}
+                                </p>
 
-                            <p className="result-description">
-                                {resource.description}
-                            </p>
+
+                                <div className="resourceMeta">
+
+                                    {resource.location && (
+                                        <span>
+                                            ⌖ {resource.location}
+                                        </span>
+                                    )}
+
+                                    {resource.service_area && (
+                                        <span>
+                                            Service area: {resource.service_area}
+                                        </span>
+                                    )}
+
+                                </div>
+
+
+                                <button
+                                    type="button"
+                                    className="resourceView"
+                                    onClick={(e) => {
+                                        e.stopPropagation();
+                                        openResource(resource.id);
+                                    }}
+                                >
+                                    View resource →
+                                </button>
+
+
                         </div>
                     ))}
 

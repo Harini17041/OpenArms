@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../style/category.css"
-import {House, Brain, HandHeart, Cross} from 'lucide-react';
+import {House, Brain, HandHeart, Book, Apple, Briefcase, Coins, Shield} from 'lucide-react';
 
 function CategoryCard() {
     const navigate = useNavigate();
@@ -12,6 +12,7 @@ function CategoryCard() {
 
     return (
         <div className="cateDiv">
+            <h2>Look through our different categories</h2>
 
             <div
                 id="Shelter"
@@ -37,6 +38,45 @@ function CategoryCard() {
                 <HandHeart /> Health Care
             </div>
 
+            <div
+                id="Education"
+                className="cateCard"
+                onClick={() => goTo("Education")}
+            >
+                <Book /> Education
+            </div>
+
+            <div
+                id="Food"
+                className="cateCard"
+                onClick={() => goTo("Food")}
+            >
+                <Apple /> Food
+            </div>
+
+            <div
+                id="Employment"
+                className="cateCard"
+                onClick={() => goTo("Employment")}
+            >
+                <Briefcase /> Employment
+            </div>
+
+            <div
+                id="financial aid"
+                className="cateCard"
+                onClick={() => goTo("Financialassistance")}
+            >
+                <Coins /> Financial Aid
+            </div>
+
+            <div
+                id="safety"
+                className="cateCard"
+                onClick={() => goTo("Safety")}
+            >
+                <Shield /> Safety
+            </div>
         </div>
     );
 }
