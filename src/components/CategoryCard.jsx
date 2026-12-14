@@ -31,22 +31,6 @@ function CategoryCard() {
             </div>
 
             <div
-                id="HealthCare"
-                className="cateCard"
-                onClick={() => goTo("Healthcare")}
-            >
-                <HandHeart /> Health Care
-            </div>
-
-            <div
-                id="Education"
-                className="cateCard"
-                onClick={() => goTo("Education")}
-            >
-                <Book /> Education
-            </div>
-
-            <div
                 id="Food"
                 className="cateCard"
                 onClick={() => goTo("Food")}

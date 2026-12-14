@@ -83,7 +83,6 @@ function Account() {
             <section className="accountHeader">
                 <p className="accountEyebrow">YOUR OPENARMS ACCOUNT</p>
                 <h1>Welcome, {profile.username}.</h1>
-                <p>Manage your account and your saved resources.</p>
             </section>
 
             <section className="accountContent">

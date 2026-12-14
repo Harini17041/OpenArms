@@ -27,11 +27,9 @@ function Explore() {
         "Shelter",
         "Safety",
         "Mental Health",
-        "Healthcare",
-        "Education",
         "Food",
         "Employment",
-        "Financial assistance"
+        "Financial"
     ];
 
     useEffect(() => {

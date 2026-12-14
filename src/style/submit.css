@@ -1,0 +1,231 @@
+
+.submitPage {
+    min-height: 100vh;
+    background: var(--color-bg, #FEFAE0);
+    padding: 65px 8%;
+    color: var(--color-text, #283618);
+    font-family: var(--font-family, 'Instrument Sans', sans-serif);
+}
+
+
+.submitHeader {
+    max-width: 720px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.submitEyebrow {
+    color: var(--color-accent, #BC6C25);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.submitHeader h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    font-weight: 500;
+    margin: 16px 0;
+}
+
+.submitHeader p {
+    color: var(--color-text-light, #606C38);
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: auto;
+}
+
+.submitForm {
+    max-width: 850px;
+    margin: auto;
+    background: #fffdf5;
+    border: 1px solid rgba(40, 54, 24, 0.12);
+    border-radius: 10px;
+    padding: 35px 45px;
+    box-shadow: 0 8px 30px rgba(40, 54, 24, 0.05);
+}
+
+.submitSection {
+    padding: 25px 0 35px;
+    border-bottom: 1px solid rgba(40, 54, 24, 0.12);
+}
+
+.submitSection:first-child {
+    padding-top: 5px;
+}
+
+.sectionHeading {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.sectionNumber {
+    color: var(--color-accent, #BC6C25);
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    padding-top: 2px;
+}
+
+.sectionHeading h2 {
+    font-family: Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    margin: 0 0 6px;
+}
+
+.sectionHeading p {
+    font-size: 0.85rem;
+    color: var(--color-text-light, #606C38);
+    margin: 0;
+}
+
+/* GRID */
+
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 20px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.fullWidth {
+    grid-column: 1 / -1;
+}
+
+/* INPUTS */
+
+.formGroup label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    background: #FEFAE0;
+    border: 1px solid rgba(40, 54, 24, 0.2);
+    border-radius: 5px;
+    color: var(--color-text, #283618);
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formGroup input,
+.formGroup select {
+    min-height: 46px;
+}
+
+.formGroup textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.6;
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+    color: #92957e;
+    opacity: 1;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+    border-color: var(--color-accent, #BC6C25);
+    box-shadow: 0 0 0 3px rgba(188, 108, 37, 0.12);
+}
+
+.formGroup small {
+    color: var(--color-text-light, #606C38);
+    font-size: 0.78rem;
+    line-height: 1.6;
+    margin-top: 9px;
+}
+
+.submitFooter {
+    padding-top: 28px;
+}
+
+.submitFooter > p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--color-text-light, #606C38);
+    margin-bottom: 20px;
+}
+
+.submitButton {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border: none;
+    border-radius: 5px;
+    background: var(--color-text, #283618);
+    color: #FEFAE0;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.submitButton:hover:not(:disabled) {
+    background: var(--color-accent, #BC6C25);
+    transform: translateY(-2px);
+}
+
+.submitButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.submitButton span {
+    font-size: 1.3rem;
+}
+
+.submitMessage {
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border-radius: 5px;
+    background: rgba(96, 108, 56, 0.12);
+    color: var(--color-text, #283618);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+
+@media (max-width: 650px) {
+    .submitPage {
+        padding: 40px 5%;
+    }
+
+    .submitForm {
+        padding: 25px 20px;
+    }
+
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .fullWidth {
+        grid-column: auto;
+    }
+
+    .submitHeader h1 {
+        font-size: 2.4rem;
+    }
+}
