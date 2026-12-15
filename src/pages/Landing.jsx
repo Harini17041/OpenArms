@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar";
 import Search from "../components/SearchBar";
 import CategoryCard from "../components/CategoryCard";
-import "../style/Landing.css"
+import "../style/landing.css";
 
 function Land() {
     return(
