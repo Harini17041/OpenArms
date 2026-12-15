@@ -82,8 +82,6 @@
     margin: 0;
 }
 
-/* GRID */
-
 .formGrid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -99,8 +97,6 @@
 .fullWidth {
     grid-column: 1 / -1;
 }
-
-/* INPUTS */
 
 .formGroup label {
     font-size: 0.88rem;

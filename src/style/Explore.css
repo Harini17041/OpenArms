@@ -487,6 +487,7 @@
         flex: 0 1 auto;
         padding: 10px 13px;
         font-size: 12px;
+        width: 15vw;
     }
 
     .resourceGrid {
@@ -528,6 +529,7 @@
     .categoryFilter {
         padding: 9px 10px;
         font-size: 11px;
+        width: 18vw;
     }
 
     .resourceCount {

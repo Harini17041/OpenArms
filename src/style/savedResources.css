@@ -102,3 +102,11 @@ button {
     color: #a33;
     margin-bottom: 20px;
 }
+
+@media (max-width: 650px) {
+
+    .savedCardActions button,
+    .savedEmpty button {
+        width: 22vw;
+    }
+}
